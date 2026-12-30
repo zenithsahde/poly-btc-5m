@@ -7,4 +7,5 @@ pub mod fv_snapshots;
 /// strategy/mod.rs
 pub mod signal;
 pub mod snap30ms;
+pub mod snapshot_io;
 pub mod volatility;
